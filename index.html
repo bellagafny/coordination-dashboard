@@ -25,6 +25,8 @@ table.resp-matrix th{text-align:center}table.resp-matrix td:not(:first-child){te
 .mg-stage .mg-lines{display:flex;flex-direction:column;gap:2px;font-size:12px;margin-top:7px}.mg-stage-half .v{font-size:21px}.mg-stage-half .mg-lines{font-size:11px;margin-top:4px}.cards.mg-stage-cmp{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
 th.mg-th-before{background:#5b6b82}th.mg-th-from{background:#2e7d32}th.mg-sep,td.mg-sep{border-right:2px solid var(--navy)}td.mg-cell{text-align:center}td.mg-cell:hover{background:#ffe7cc}td.mg-cell.mg-on{background:#ffc98f;font-weight:bold}table tfoot td.mg-cell{font-weight:bold;background:#dfe7f3}table.mg-cmp-table th{text-align:center}
 @media(max-width:650px){.cards.mg-stage-cmp{grid-template-columns:1fr}.mg-selbar{gap:8px}}
+/* data-freshness line (freshness.js) -- separate from the refresh-validation banner */
+header p.fresh{display:inline-block;margin:2px 0 0;padding:3px 10px;border-radius:12px;font-size:12px;font-weight:bold;line-height:1.4}.fresh-ok{background:#e2f0d9;color:#315a24}.fresh-warn{background:#ffd966;color:#5c4400}.fresh-alert{background:#c00000;color:#fff}.fresh-unknown{background:#ffffff33;color:#fff}.fresh-reload{color:inherit;text-decoration:underline}
 /* summary tab: sticky filter bar (returns_mgmt.js) */
 #returns-summary{--mg-hdr-h:0px;--mg-fb-h:0px}
 #returns-summary .fb{position:sticky;top:var(--mg-hdr-h);z-index:9;background:#eef3fb;border:1px solid var(--line);border-radius:8px;padding:8px 12px;margin:0 0 12px;box-shadow:0 3px 8px rgba(23,54,93,.14)}
@@ -97,7 +99,7 @@ th.mg-th-before{background:#5b6b82}th.mg-th-from{background:#2e7d32}th.mg-sep,td
 #inventory td.num,#inventory th{text-align:center}#inventory td.num{direction:ltr}#inventory td:first-child{text-align:right}th.inv-sortable{cursor:pointer;user-select:none}th.inv-sortable:hover{background:var(--navy)}.inv-sort-ind{font-size:11px}.inv-good{color:#2e7d32;font-weight:bold}.inv-bad{color:var(--red);font-weight:bold}.inv-neutral{color:var(--navy);font-weight:bold}.inv-flat{color:#667085}.inv-na{color:#667085;font-size:11.5px}
 .mm-wrap{max-width:820px}table.mm-table{min-width:0}table.mm-table th{white-space:normal}@media(max-width:650px){table.mm-table td.mm-label{white-space:normal}}table.mm-table th,table.mm-table td.num{text-align:center}table.mm-table td.mm-label{font-weight:bold}table.mm-table tfoot td{font-weight:bold;background:#dfe7f3;border-top:2px solid var(--navy)}.mm-partial{display:inline-block;margin-inline-start:6px;padding:1px 8px;border-radius:10px;background:var(--yellowSoft);color:#7f6000;font-size:11px;font-weight:bold}details.mm-daily{margin-top:12px}details.mm-daily summary{cursor:pointer;font-weight:bold;color:var(--navy);font-size:14px;padding:6px 0}details.mm-daily table{min-width:560px}.mm-warn{color:#8b0000;font-weight:bold}
 </style></head><body>
-<header><h1>דשבורד תיאום הזמנות</h1><p id="metaLine">טוען נתונים…</p><nav><a href="#coord">תאום</a><a href="#exceptions">חריגי תאום</a><a href="#trade">טיפול סחר</a><a href="#returns-mahalav">החזרות/החלפות מחלב</a><a href="#returns-monitin">החזרות/החלפות מוניטין</a><a href="#returns-summary">סיכום החזרות והחלפות</a><a href="#returns-from-oct">החזרות והחלפות — מ-01/10/2026</a><a href="#inventory">התפתחות מלאי מוצרים מושמשים</a></nav></header><main>
+<header><h1>דשבורד תיאום הזמנות</h1><p id="metaLine">טוען נתונים…</p><p id="freshLine" class="fresh fresh-unknown">בודק עדכניות נתונים…</p><nav><a href="#coord">תאום</a><a href="#exceptions">חריגי תאום</a><a href="#trade">טיפול סחר</a><a href="#returns-mahalav">החזרות/החלפות מחלב</a><a href="#returns-monitin">החזרות/החלפות מוניטין</a><a href="#returns-summary">סיכום החזרות והחלפות</a><a href="#returns-from-oct">החזרות והחלפות — מ-01/10/2026</a><a href="#inventory">התפתחות מלאי מוצרים מושמשים</a></nav></header><main>
 
 <div id="statusBanner"></div>
 
@@ -364,6 +366,7 @@ th.mg-th-before{background:#5b6b82}th.mg-th-from{background:#2e7d32}th.mg-sep,td
 <script src="inventory.js"></script>
 <script src="inventory_aging.js"></script>
 <script src="monthly_management.js"></script>
+<script src="freshness.js"></script>
 <script>
 // Day labels (DECISIONS 19, re-approved 2026-11-16): a figure of ONE day is titled "היום (עד HH:MM)" only when
 // that day is today's date in Israel (Asia/Jerusalem, never the viewer's clock); otherwise
@@ -489,6 +492,7 @@ fetch('dashboard_data.json', {cache: 'no-store'})
     const meta = data.metadata || {};
     document.getElementById('metaLine').textContent =
       `נכון ל־${meta.dataAsOf || '—'} | רענון אחרון: ${meta.lastRefresh || '—'}`;
+    if (typeof FRESHNESS !== 'undefined') FRESHNESS.start(meta);
 
     const banner = document.getElementById('statusBanner');
     const ok = meta.refreshStatus === 'PASSED';
@@ -538,6 +542,7 @@ fetch('dashboard_data.json', {cache: 'no-store'})
   .catch(err => {
     if (typeof MONTHLY_MGMT !== 'undefined') MONTHLY_MGMT.unavailable();
     document.getElementById('metaLine').textContent = 'שגיאה בטעינת dashboard_data.json: ' + err.message;
+    if (typeof FRESHNESS !== 'undefined') FRESHNESS.start(null);
     const banner = document.getElementById('statusBanner');
     banner.className = 'status-banner status-bad';
     banner.textContent = 'לא ניתן היה לטעון את נתוני הדשבורד (dashboard_data.json חסר או שגוי).';
