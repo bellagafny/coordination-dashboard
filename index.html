@@ -171,8 +171,29 @@ header p.fresh{display:inline-block;margin:2px 0 0;padding:3px 10px;border-radiu
   <div class="card warn"><div class="v" id="ttWithNotes">–</div><div class="k">עם הערה</div></div>
   <div class="card"><div class="v" id="ttWithoutNotes">–</div><div class="k">ללא הערה</div></div>
 </div>
-<h3>רשימת עבודה</h3>
-<div class="table-wrap"><table><thead><tr><th>מספר הזמנה</th><th>סטטוס נוכחי</th><th>תאריך סטטוס</th><th>ימי עסקים</th><th>SLA</th><th>הערה פנימית אחרונה</th></tr></thead><tbody id="tradeWorklistBody"></tbody></table></div>
+<!-- Display-only split by current status (2026-12-06). Area 1 = "לברור הסחר"; area 2 = every other
+     status of the trade population ("ממתין ללקוח", and "לקוח לא עונה" if present — user decision).
+     Counts are taken from tradeTreatmentWorklist as published; SLA / business days are not recomputed. -->
+<h3>לברור הסחר</h3>
+<div class="cards">
+  <div class="card"><div class="v" id="ttClarTotal">–</div><div class="k">סה"כ הזמנות</div></div>
+  <div class="card good"><div class="v" id="ttClarWithin">–</div><div class="k">Within SLA</div></div>
+  <div class="card bad"><div class="v" id="ttClarOver">–</div><div class="k">Over SLA</div></div>
+  <div class="card warn"><div class="v" id="ttClarWithNotes">–</div><div class="k">עם הערה</div></div>
+  <div class="card"><div class="v" id="ttClarWithoutNotes">–</div><div class="k">ללא הערה</div></div>
+</div>
+<h3>רשימת עבודה — לברור הסחר</h3>
+<div class="table-wrap"><table><thead><tr><th>מספר הזמנה</th><th>סטטוס נוכחי</th><th>תאריך סטטוס</th><th>ימי עסקים</th><th>SLA</th><th>הערה פנימית אחרונה</th></tr></thead><tbody id="tradeWorklistClarBody"></tbody></table></div>
+<h3>ממתין ללקוח</h3>
+<div class="cards">
+  <div class="card"><div class="v" id="ttCustTotal">–</div><div class="k">סה"כ הזמנות</div></div>
+  <div class="card good"><div class="v" id="ttCustWithin">–</div><div class="k">Within SLA</div></div>
+  <div class="card bad"><div class="v" id="ttCustOver">–</div><div class="k">Over SLA</div></div>
+  <div class="card warn"><div class="v" id="ttCustWithNotes">–</div><div class="k">עם הערה</div></div>
+  <div class="card"><div class="v" id="ttCustWithoutNotes">–</div><div class="k">ללא הערה</div></div>
+</div>
+<h3>רשימת עבודה — ממתין ללקוח</h3>
+<div class="table-wrap"><table><thead><tr><th>מספר הזמנה</th><th>סטטוס נוכחי</th><th>תאריך סטטוס</th><th>ימי עסקים</th><th>SLA</th><th>הערה פנימית אחרונה</th></tr></thead><tbody id="tradeWorklistCustBody"></tbody></table></div>
 </section>
 
 <section class="section" id="returns-mahalav"><h2>Dashboard החזרות/החלפות מחלב</h2>
@@ -474,6 +495,24 @@ function renderTradeWorklist(tbody, rows){
   </tr>`).join('');
 }
 
+// Display-only split of the trade worklist by current status. Same counting rules as
+// app/json_builder.build_trade_treatment (sla label as published; note = non-empty internalNote),
+// so the two areas always add up to the overall tradeTreatment cards above.
+const TRADE_CLARIFICATION = 'לברור הסחר';
+function renderTradeAreas(rows){
+  const areas = {Clar: rows.filter(r => r.currentStatus === TRADE_CLARIFICATION),
+                 Cust: rows.filter(r => r.currentStatus !== TRADE_CLARIFICATION)};
+  for (const [key, list] of Object.entries(areas)) {
+    const withNotes = list.filter(r => (r.internalNote ?? '') !== '').length;
+    document.getElementById(`tt${key}Total`).textContent = list.length;
+    document.getElementById(`tt${key}Within`).textContent = list.filter(r => r.sla === 'Within SLA').length;
+    document.getElementById(`tt${key}Over`).textContent = list.filter(r => r.sla === 'Over SLA').length;
+    document.getElementById(`tt${key}WithNotes`).textContent = withNotes;
+    document.getElementById(`tt${key}WithoutNotes`).textContent = list.length - withNotes;
+    renderTradeWorklist(document.getElementById(`tradeWorklist${key}Body`), list);
+  }
+}
+
 fetch('dashboard_data.json', {cache: 'no-store'})
   .then(r => { if(!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
   .then(data => {
@@ -523,7 +562,7 @@ fetch('dashboard_data.json', {cache: 'no-store'})
     document.getElementById('ttOver').textContent = tt.overSla ?? '–';
     document.getElementById('ttWithNotes').textContent = tt.withNotes ?? '–';
     document.getElementById('ttWithoutNotes').textContent = tt.withoutNotes ?? '–';
-    renderTradeWorklist(document.getElementById('tradeWorklistBody'), data.tradeTreatmentWorklist || []);
+    renderTradeAreas(data.tradeTreatmentWorklist || []);
     // Monthly management summary (independent block; a failure here never affects the rest).
     if (typeof MONTHLY_MGMT !== 'undefined') { try { MONTHLY_MGMT.render(data); } catch (e) { MONTHLY_MGMT.unavailable(); } }
   })
