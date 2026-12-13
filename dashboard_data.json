@@ -1,31 +1,31 @@
 {
   "metadata": {
-    "lastRefresh": "13/12/2026 17:01",
-    "dataAsOf": "13/12/2026 17:00",
+    "lastRefresh": "13/12/2026 17:31",
+    "dataAsOf": "13/12/2026 17:26",
     "sourceFile": "STATUS_b070213_20261213_0512SS.XLS",
     "refreshStatus": "PASSED",
-    "sourceRowCount": 427449,
+    "sourceRowCount": 427478,
     "uniqueOrders": 68492,
-    "sourceFileTime": "13/12/2026 17:01"
+    "sourceFileTime": "13/12/2026 17:31"
   },
   "currentWaiting": {
     "total": 21,
-    "withinSla": 18,
-    "overSla": 3,
-    "reentryCurrentlyWaiting": 2
+    "withinSla": 17,
+    "overSla": 4,
+    "reentryCurrentlyWaiting": 3
   },
   "currentWaitingLatestEntry": {
     "total": 21,
     "withinSla": 20,
     "overSla": 1,
-    "reentryCurrentlyWaiting": 2
+    "reentryCurrentlyWaiting": 3
   },
   "waitingAging": {
     "bySlaStart": {
-      "עד יום עסקים אחד": 17,
+      "עד יום עסקים אחד": 16,
       "2 ימי עסקים": 1,
       "3 ימי עסקים": 1,
-      "4–5 ימי עסקים": 0,
+      "4–5 ימי עסקים": 1,
       "יותר מ־5 ימי עסקים": 2
     },
     "byLastEntry": {
@@ -63,6 +63,15 @@
       "businessDaysSla": 3,
       "sla": "Over SLA",
       "agingGroupByLastEntry": "3 ימי עסקים"
+    },
+    {
+      "orderNumber": "SO26S0024250",
+      "orderDate": "07/12/2026",
+      "currentWaitingEntry": "13/12/2026 17:23",
+      "firstWaitingEntry": "07/12/2026 13:43",
+      "businessDaysSla": 4,
+      "sla": "Over SLA",
+      "agingGroupByLastEntry": "עד יום עסקים אחד"
     }
   ],
   "overSlaOrdersLatestEntry": [
@@ -76,11 +85,11 @@
     }
   ],
   "reentries": {
-    "uniqueTrueReentryOrders": 707,
-    "totalReentryEvents": 876,
-    "currentlyWaitingTrueReentries": 2,
+    "uniqueTrueReentryOrders": 708,
+    "totalReentryEvents": 877,
+    "currentlyWaitingTrueReentries": 3,
     "openReentryOrders": 63,
-    "closedReentryOrders": 644
+    "closedReentryOrders": 645
   },
   "currentWaitingReentries": [
     {
@@ -101,6 +110,16 @@
       "businessDaysSla": 8,
       "sla": "Over SLA",
       "waitingEpisodeCount": 3,
+      "previousStatusBeforeCurrentEntry": "פתיחה מחדש"
+    },
+    {
+      "orderNumber": "SO26S0024250",
+      "firstWaitingEntry": "07/12/2026 13:43",
+      "currentWaitingEntry": "13/12/2026 17:23",
+      "businessDaysCurrentlyWaiting": 0,
+      "businessDaysSla": 4,
+      "sla": "Over SLA",
+      "waitingEpisodeCount": 2,
       "previousStatusBeforeCurrentEntry": "פתיחה מחדש"
     }
   ],
@@ -9956,11 +9975,10 @@
       },
       "finalStatus": {
         "מבוטלת": 2,
-        "בוצעה": 35,
+        "בוצעה": 36,
         "חזרה ובוטלה": 2,
         "תיאום עתידי": 1,
-        "תואם להפצה": 2,
-        "המתנה לאיסוף": 1
+        "תואם להפצה": 2
       }
     },
     {
@@ -10087,12 +10105,11 @@
       },
       "finalStatus": {
         "ממתין לתאום": 2,
-        "בוצעה": 48,
+        "בוצעה": 49,
         "מבוטלת": 5,
         "מאושרת לניפו": 1,
         "תאום לא סופי": 11,
-        "תואם להפצה": 2,
-        "המתנה לאיסוף": 1
+        "תואם להפצה": 2
       }
     },
     {
@@ -10110,12 +10127,11 @@
         "לברור הסחר": 7
       },
       "finalStatus": {
-        "בוצעה": 34,
+        "בוצעה": 35,
         "תואם להפצה": 2,
         "מבוטלת": 3,
         "תאום לא סופי": 11,
         "מאושרת לניפו": 1,
-        "המתנה לאיסוף": 1,
         "חזרה ובוטלה": 1,
         "פתיחה מחדש": 1
       }
@@ -10200,11 +10216,12 @@
         "טיוטא": 2
       },
       "finalStatus": {
-        "בוצעה": 45,
-        "המתנה לאיסוף": 5,
+        "בוצעה": 46,
+        "המתנה לאיסוף": 3,
         "מאושר לבצוע": 1,
         "תאום לא סופי": 8,
         "לברור הסחר": 2,
+        "ממתין לתאום": 1,
         "מבוטלת": 1,
         "תואם להפצה": 1
       }
@@ -10223,9 +10240,9 @@
         "מבוטלת": 2
       },
       "finalStatus": {
-        "בוצעה": 40,
+        "בוצעה": 41,
         "ממתין לתאום": 1,
-        "המתנה לאיסוף": 2,
+        "המתנה לאיסוף": 1,
         "לברור הסחר": 1,
         "תאום לא סופי": 6,
         "תואם להפצה": 3,
@@ -10296,18 +10313,18 @@
     {
       "date": "13/12/2026",
       "totalOrdersCreated": 136,
-      "enteredWaiting": 46,
-      "exitedWaiting": 38,
+      "enteredWaiting": 49,
+      "exitedWaiting": 41,
       "endingWaitingBalance": 21,
       "firstNextStatus": {
         "תואם להפצה": 9,
-        "תאום לא סופי": 28,
+        "תאום לא סופי": 31,
         "לברור הסחר": 1
       },
       "finalStatus": {
         "ממתין לתאום": 17,
         "בוצעה": 6,
-        "תאום לא סופי": 17,
+        "תאום לא סופי": 20,
         "תואם להפצה": 6
       }
     }
@@ -10315,8 +10332,8 @@
   "todayCoordination": {
     "date": "13/12/2026",
     "totalOrdersCreated": 136,
-    "enteredWaiting": 46,
-    "exitedWaiting": 38
+    "enteredWaiting": 49,
+    "exitedWaiting": 41
   },
   "monthly": {
     "coordinationFlow": [
@@ -10702,13 +10719,13 @@
       {
         "month": "01/12/2026",
         "totalOrdersCreated": 808,
-        "enteredWaiting": 443,
-        "exitedWaiting": 513,
+        "enteredWaiting": 446,
+        "exitedWaiting": 516,
         "endingWaitingBalance": 21,
         "statusBreakdown": {
           "אוש אין מלאי": 3,
           "תואם להפצה": 216,
-          "תאום לא סופי": 245,
+          "תאום לא סופי": 248,
           "מבוטלת": 7,
           "חזרה ובוטלה": 1,
           "אושר לשינוי": 1,
@@ -10815,18 +10832,18 @@
         "totalExitedToMonitin": 216,
         "outcomeBreakdown": {
           "תואם להפצה": 13,
-          "ממתין לתאום": 1,
-          "בוצעה": 177,
+          "ממתין לתאום": 2,
+          "בוצעה": 180,
           "מבוטלת": 2,
           "מאושרת לניפו": 1,
-          "המתנה לאיסוף": 15,
+          "המתנה לאיסוף": 11,
           "אשור אובליגו": 1,
           "מאושר לבצוע": 1,
           "תאום לא סופי": 3,
           "לברור הסחר": 1,
           "חזרה ובוטלה": 1
         },
-        "pctCompleted": 0.8194444444444444
+        "pctCompleted": 0.8333333333333334
       }
     ]
   },
@@ -12951,8 +12968,8 @@
       "nextStatus": null,
       "currentStatus": "לברור הסחר",
       "currentState": "Still in לברור הסחר",
-      "calendarHours": 172.7,
-      "calendarDays": 7.2,
+      "calendarHours": 173.13,
+      "calendarDays": 7.21,
       "businessDays": 5
     },
     {
@@ -14019,8 +14036,8 @@
       "nextStatus": null,
       "currentStatus": "לברור הסחר",
       "currentState": "Still in לברור הסחר",
-      "calendarHours": 484.62,
-      "calendarDays": 20.19,
+      "calendarHours": 485.05,
+      "calendarDays": 20.21,
       "businessDays": 14
     },
     {
@@ -14127,8 +14144,8 @@
       "nextStatus": null,
       "currentStatus": "לברור הסחר",
       "currentState": "Still in לברור הסחר",
-      "calendarHours": 245.9,
-      "calendarDays": 10.25,
+      "calendarHours": 246.33,
+      "calendarDays": 10.26,
       "businessDays": 6
     },
     {
@@ -14173,7 +14190,7 @@
       "lastEntryDateTime": "29/11/2026 11:18",
       "exitDateTime": "01/12/2026 16:59",
       "nextStatus": "ממתין לתאום",
-      "currentStatus": "המתנה לאיסוף",
+      "currentStatus": "בוצעה",
       "currentState": "Exited",
       "calendarHours": 53.68,
       "calendarDays": 2.24,
@@ -14283,8 +14300,8 @@
       "nextStatus": null,
       "currentStatus": "לברור הסחר",
       "currentState": "Still in לברור הסחר",
-      "calendarHours": 74.8,
-      "calendarDays": 3.12,
+      "calendarHours": 75.23,
+      "calendarDays": 3.13,
       "businessDays": 1
     },
     {
@@ -14307,8 +14324,8 @@
       "nextStatus": null,
       "currentStatus": "לברור הסחר",
       "currentState": "Still in לברור הסחר",
-      "calendarHours": 77.13,
-      "calendarDays": 3.21,
+      "calendarHours": 77.57,
+      "calendarDays": 3.23,
       "businessDays": 1
     },
     {
@@ -14403,8 +14420,8 @@
       "nextStatus": null,
       "currentStatus": "לברור הסחר",
       "currentState": "Still in לברור הסחר",
-      "calendarHours": 170.55,
-      "calendarDays": 7.11,
+      "calendarHours": 170.98,
+      "calendarDays": 7.12,
       "businessDays": 5
     },
     {
@@ -14415,8 +14432,8 @@
       "nextStatus": null,
       "currentStatus": "לברור הסחר",
       "currentState": "Still in לברור הסחר",
-      "calendarHours": 77.27,
-      "calendarDays": 3.22,
+      "calendarHours": 77.7,
+      "calendarDays": 3.24,
       "businessDays": 1
     },
     {
@@ -14439,8 +14456,8 @@
       "nextStatus": null,
       "currentStatus": "לברור הסחר",
       "currentState": "Still in לברור הסחר",
-      "calendarHours": 125.5,
-      "calendarDays": 5.23,
+      "calendarHours": 125.93,
+      "calendarDays": 5.25,
       "businessDays": 3
     },
     {
@@ -14487,8 +14504,8 @@
       "nextStatus": null,
       "currentStatus": "לברור הסחר",
       "currentState": "Still in לברור הסחר",
-      "calendarHours": 1.35,
-      "calendarDays": 0.06,
+      "calendarHours": 1.78,
+      "calendarDays": 0.07,
       "businessDays": 0
     }
   ],
@@ -14893,7 +14910,7 @@
     "status": "PASSED",
     "error": null,
     "basis": "latestRouteAssignment",
-    "dataAsOf": "13/12/2026 17:00",
+    "dataAsOf": "13/12/2026 17:26",
     "checks": [
       {
         "name": "one entry route per order",
@@ -14957,8 +14974,8 @@
       "to": "13/12/2026",
       "partial": true,
       "ordersReceived": 808,
-      "waitingForCoordination": 404,
-      "approvedForIssue": 321,
+      "waitingForCoordination": 406,
+      "approvedForIssue": 323,
       "pickup": 2,
       "coordinatedMonitin": 448
     },
@@ -15014,7 +15031,7 @@
       {
         "date": "07/12/2026",
         "ordersReceived": 85,
-        "waitingForCoordination": 56,
+        "waitingForCoordination": 55,
         "approvedForIssue": 21,
         "pickup": 1,
         "coordinatedMonitin": 62
@@ -15062,8 +15079,8 @@
       {
         "date": "13/12/2026",
         "ordersReceived": 136,
-        "waitingForCoordination": 46,
-        "approvedForIssue": 62,
+        "waitingForCoordination": 49,
+        "approvedForIssue": 64,
         "pickup": 0,
         "coordinatedMonitin": 22
       }
@@ -15075,7 +15092,7 @@
       {
         "name": "Current Waiting: Within SLA + Over SLA = Total",
         "passed": true,
-        "detail": "18 + 3 vs total 21"
+        "detail": "17 + 4 vs total 21"
       },
       {
         "name": "Trade Treatment: With Notes + Without Notes = Total",
@@ -15095,7 +15112,7 @@
       {
         "name": "Reentries-currently-waiting consistent across First/Latest Entry views",
         "passed": true,
-        "detail": "first=2 vs latest=2"
+        "detail": "first=3 vs latest=3"
       },
       {
         "name": "First Entry aging buckets reconcile with Current Waiting KPI",
@@ -15110,12 +15127,12 @@
       {
         "name": "Current Waiting reentries reconcile with TRUE-reentry population",
         "passed": true,
-        "detail": "2 rows vs KPI 2"
+        "detail": "3 rows vs KPI 3"
       },
       {
         "name": "Over-SLA detail unique-order count equals Over-SLA KPI",
         "passed": true,
-        "detail": "3 rows (3 unique) vs KPI 3"
+        "detail": "4 rows (4 unique) vs KPI 4"
       },
       {
         "name": "Latest Entry Over-SLA detail unique-order count equals Latest Entry Over-SLA KPI",
@@ -15150,7 +15167,7 @@
       {
         "name": "Data As Of is not a 1900 placeholder date",
         "passed": true,
-        "detail": "dataAsOf=13/12/2026 17:00"
+        "detail": "dataAsOf=13/12/2026 17:26"
       }
     ]
   }
