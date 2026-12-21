@@ -1,12 +1,12 @@
 {
   "metadata": {
-    "lastRefresh": "21/12/2026 08:00",
-    "dataAsOf": "21/12/2026 07:51",
+    "lastRefresh": "21/12/2026 08:31",
+    "dataAsOf": "21/12/2026 08:30",
     "sourceFile": "STATUS_b070213_20261221_0812SS.XLS",
     "refreshStatus": "PASSED",
-    "sourceRowCount": 430489,
+    "sourceRowCount": 430496,
     "uniqueOrders": 68957,
-    "sourceFileTime": "21/12/2026 08:00"
+    "sourceFileTime": "21/12/2026 08:31"
   },
   "currentWaiting": {
     "total": 5,
@@ -10314,18 +10314,22 @@
     {
       "date": "21/12/2026",
       "totalOrdersCreated": 1,
-      "enteredWaiting": 0,
-      "exitedWaiting": 0,
+      "enteredWaiting": 1,
+      "exitedWaiting": 1,
       "endingWaitingBalance": 5,
-      "firstNextStatus": {},
-      "finalStatus": {}
+      "firstNextStatus": {
+        "תאום לא סופי": 1
+      },
+      "finalStatus": {
+        "תאום לא סופי": 1
+      }
     }
   ],
   "todayCoordination": {
     "date": "21/12/2026",
     "totalOrdersCreated": 1,
-    "enteredWaiting": 0,
-    "exitedWaiting": 0
+    "enteredWaiting": 1,
+    "exitedWaiting": 1
   },
   "monthly": {
     "coordinationFlow": [
@@ -10711,13 +10715,13 @@
       {
         "month": "01/12/2026",
         "totalOrdersCreated": 1273,
-        "enteredWaiting": 626,
-        "exitedWaiting": 712,
+        "enteredWaiting": 627,
+        "exitedWaiting": 713,
         "endingWaitingBalance": 5,
         "statusBreakdown": {
           "אוש אין מלאי": 4,
           "תואם להפצה": 314,
-          "תאום לא סופי": 333,
+          "תאום לא סופי": 334,
           "מבוטלת": 7,
           "חזרה ובוטלה": 1,
           "אושר לשינוי": 1,
@@ -13820,8 +13824,8 @@
       "nextStatus": null,
       "currentStatus": "לברור הסחר",
       "currentState": "Still in לברור הסחר",
-      "calendarHours": 136.78,
-      "calendarDays": 5.7,
+      "calendarHours": 137.43,
+      "calendarDays": 5.73,
       "businessDays": 4
     },
     {
@@ -14048,8 +14052,8 @@
       "nextStatus": null,
       "currentStatus": "לברור הסחר",
       "currentState": "Still in לברור הסחר",
-      "calendarHours": 135.08,
-      "calendarDays": 5.63,
+      "calendarHours": 135.73,
+      "calendarDays": 5.66,
       "businessDays": 4
     },
     {
@@ -14444,8 +14448,8 @@
       "nextStatus": null,
       "currentStatus": "לברור הסחר",
       "currentState": "Still in לברור הסחר",
-      "calendarHours": 353.4,
-      "calendarDays": 14.72,
+      "calendarHours": 354.05,
+      "calendarDays": 14.75,
       "businessDays": 11
     },
     {
@@ -14576,8 +14580,8 @@
       "nextStatus": null,
       "currentStatus": "לברור הסחר",
       "currentState": "Still in לברור הסחר",
-      "calendarHours": 18.08,
-      "calendarDays": 0.75,
+      "calendarHours": 18.73,
+      "calendarDays": 0.78,
       "businessDays": 1
     },
     {
@@ -14588,8 +14592,8 @@
       "nextStatus": null,
       "currentStatus": "לברור הסחר",
       "currentState": "Still in לברור הסחר",
-      "calendarHours": 94.58,
-      "calendarDays": 3.94,
+      "calendarHours": 95.23,
+      "calendarDays": 3.97,
       "businessDays": 2
     }
   ],
@@ -15004,7 +15008,7 @@
     "status": "PASSED",
     "error": null,
     "basis": "latestRouteAssignment",
-    "dataAsOf": "21/12/2026 07:51",
+    "dataAsOf": "21/12/2026 08:30",
     "checks": [
       {
         "name": "one entry route per order",
@@ -15068,8 +15072,8 @@
       "to": "21/12/2026",
       "partial": true,
       "ordersReceived": 1273,
-      "waitingForCoordination": 557,
-      "approvedForIssue": 567,
+      "waitingForCoordination": 558,
+      "approvedForIssue": 570,
       "pickup": 3,
       "coordinatedMonitin": 654
     },
@@ -15237,8 +15241,8 @@
       {
         "date": "21/12/2026",
         "ordersReceived": 1,
-        "waitingForCoordination": 0,
-        "approvedForIssue": 0,
+        "waitingForCoordination": 1,
+        "approvedForIssue": 3,
         "pickup": 0,
         "coordinatedMonitin": 0
       }
@@ -15325,7 +15329,7 @@
       {
         "name": "Data As Of is not a 1900 placeholder date",
         "passed": true,
-        "detail": "dataAsOf=21/12/2026 07:51"
+        "detail": "dataAsOf=21/12/2026 08:30"
       }
     ]
   }
