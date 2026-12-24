@@ -1,38 +1,38 @@
 {
   "metadata": {
-    "lastRefresh": "24/12/2026 07:01",
-    "dataAsOf": "23/12/2026 21:25",
+    "lastRefresh": "24/12/2026 07:31",
+    "dataAsOf": "24/12/2026 07:15",
     "sourceFile": "STATUS_b070213_20261224_0712SS.XLS",
     "refreshStatus": "PASSED",
-    "sourceRowCount": 432774,
-    "uniqueOrders": 69317,
-    "sourceFileTime": "24/12/2026 07:01"
+    "sourceRowCount": 432776,
+    "uniqueOrders": 69319,
+    "sourceFileTime": "24/12/2026 07:31"
   },
   "currentWaiting": {
+    "total": 27,
+    "withinSla": 21,
+    "overSla": 6,
+    "reentryCurrentlyWaiting": 4
+  },
+  "currentWaitingLatestEntry": {
     "total": 27,
     "withinSla": 24,
     "overSla": 3,
     "reentryCurrentlyWaiting": 4
   },
-  "currentWaitingLatestEntry": {
-    "total": 27,
-    "withinSla": 26,
-    "overSla": 1,
-    "reentryCurrentlyWaiting": 4
-  },
   "waitingAging": {
     "bySlaStart": {
-      "עד יום עסקים אחד": 21,
-      "2 ימי עסקים": 3,
-      "3 ימי עסקים": 1,
-      "4–5 ימי עסקים": 2,
-      "יותר מ־5 ימי עסקים": 0
+      "עד יום עסקים אחד": 19,
+      "2 ימי עסקים": 2,
+      "3 ימי עסקים": 3,
+      "4–5 ימי עסקים": 1,
+      "יותר מ־5 ימי עסקים": 2
     },
     "byLastEntry": {
-      "עד יום עסקים אחד": 24,
+      "עד יום עסקים אחד": 22,
       "2 ימי עסקים": 2,
-      "3 ימי עסקים": 1,
-      "4–5 ימי עסקים": 0,
+      "3 ימי עסקים": 2,
+      "4–5 ימי עסקים": 1,
       "יותר מ־5 ימי עסקים": 0
     }
   },
@@ -42,7 +42,7 @@
       "orderDate": "16/12/2026",
       "currentWaitingEntry": "23/12/2026 15:20",
       "firstWaitingEntry": "16/12/2026 15:21",
-      "businessDaysSla": 5,
+      "businessDaysSla": 6,
       "sla": "Over SLA",
       "agingGroupByLastEntry": "עד יום עסקים אחד"
     },
@@ -51,18 +51,45 @@
       "orderDate": "16/12/2026",
       "currentWaitingEntry": "22/12/2026 12:46",
       "firstWaitingEntry": "16/12/2026 17:02",
-      "businessDaysSla": 5,
+      "businessDaysSla": 6,
       "sla": "Over SLA",
-      "agingGroupByLastEntry": "עד יום עסקים אחד"
+      "agingGroupByLastEntry": "2 ימי עסקים"
     },
     {
       "orderNumber": "SO26S0024996",
       "orderDate": "20/12/2026",
       "currentWaitingEntry": "20/12/2026 16:31",
       "firstWaitingEntry": "20/12/2026 16:31",
+      "businessDaysSla": 4,
+      "sla": "Over SLA",
+      "agingGroupByLastEntry": "4–5 ימי עסקים"
+    },
+    {
+      "orderNumber": "SO26S0025111",
+      "orderDate": "20/12/2026",
+      "currentWaitingEntry": "21/12/2026 15:13",
+      "firstWaitingEntry": "21/12/2026 15:13",
       "businessDaysSla": 3,
       "sla": "Over SLA",
       "agingGroupByLastEntry": "3 ימי עסקים"
+    },
+    {
+      "orderNumber": "SO26S0025136",
+      "orderDate": "21/12/2026",
+      "currentWaitingEntry": "21/12/2026 11:23",
+      "firstWaitingEntry": "21/12/2026 11:23",
+      "businessDaysSla": 3,
+      "sla": "Over SLA",
+      "agingGroupByLastEntry": "3 ימי עסקים"
+    },
+    {
+      "orderNumber": "SO26S0025192",
+      "orderDate": "21/12/2026",
+      "currentWaitingEntry": "23/12/2026 14:00",
+      "firstWaitingEntry": "21/12/2026 15:58",
+      "businessDaysSla": 3,
+      "sla": "Over SLA",
+      "agingGroupByLastEntry": "עד יום עסקים אחד"
     }
   ],
   "overSlaOrdersLatestEntry": [
@@ -71,6 +98,22 @@
       "orderDate": "20/12/2026",
       "currentWaitingEntry": "20/12/2026 16:31",
       "firstWaitingEntry": "20/12/2026 16:31",
+      "businessDaysLatestEntry": 4,
+      "sla": "Over SLA"
+    },
+    {
+      "orderNumber": "SO26S0025111",
+      "orderDate": "20/12/2026",
+      "currentWaitingEntry": "21/12/2026 15:13",
+      "firstWaitingEntry": "21/12/2026 15:13",
+      "businessDaysLatestEntry": 3,
+      "sla": "Over SLA"
+    },
+    {
+      "orderNumber": "SO26S0025136",
+      "orderDate": "21/12/2026",
+      "currentWaitingEntry": "21/12/2026 11:23",
+      "firstWaitingEntry": "21/12/2026 11:23",
       "businessDaysLatestEntry": 3,
       "sla": "Over SLA"
     }
@@ -87,8 +130,8 @@
       "orderNumber": "SO26S0021097",
       "firstWaitingEntry": "22/12/2026 15:02",
       "currentWaitingEntry": "23/12/2026 16:42",
-      "businessDaysCurrentlyWaiting": 0,
-      "businessDaysSla": 1,
+      "businessDaysCurrentlyWaiting": 1,
+      "businessDaysSla": 2,
       "sla": "Within SLA",
       "waitingEpisodeCount": 2,
       "previousStatusBeforeCurrentEntry": "לברור הסחר"
@@ -97,8 +140,8 @@
       "orderNumber": "SO26S0024870",
       "firstWaitingEntry": "16/12/2026 15:21",
       "currentWaitingEntry": "23/12/2026 15:20",
-      "businessDaysCurrentlyWaiting": 0,
-      "businessDaysSla": 5,
+      "businessDaysCurrentlyWaiting": 1,
+      "businessDaysSla": 6,
       "sla": "Over SLA",
       "waitingEpisodeCount": 2,
       "previousStatusBeforeCurrentEntry": "לברור הסחר"
@@ -107,8 +150,8 @@
       "orderNumber": "SO26S0024884",
       "firstWaitingEntry": "16/12/2026 17:02",
       "currentWaitingEntry": "22/12/2026 12:46",
-      "businessDaysCurrentlyWaiting": 1,
-      "businessDaysSla": 5,
+      "businessDaysCurrentlyWaiting": 2,
+      "businessDaysSla": 6,
       "sla": "Over SLA",
       "waitingEpisodeCount": 2,
       "previousStatusBeforeCurrentEntry": "לברור הסחר"
@@ -117,17 +160,17 @@
       "orderNumber": "SO26S0025192",
       "firstWaitingEntry": "21/12/2026 15:58",
       "currentWaitingEntry": "23/12/2026 14:00",
-      "businessDaysCurrentlyWaiting": 0,
-      "businessDaysSla": 2,
-      "sla": "Within SLA",
+      "businessDaysCurrentlyWaiting": 1,
+      "businessDaysSla": 3,
+      "sla": "Over SLA",
       "waitingEpisodeCount": 2,
       "previousStatusBeforeCurrentEntry": "מאושר לבצוע"
     }
   ],
   "tradeTreatment": {
     "total": 17,
-    "withinSla": 6,
-    "overSla": 11,
+    "withinSla": 5,
+    "overSla": 12,
     "withNotes": 9,
     "withoutNotes": 8
   },
@@ -136,7 +179,7 @@
       "orderNumber": "SO25S0008837",
       "currentStatus": "ממתין ללקוח",
       "statusDate": "02/12/2026 10:50",
-      "businessDays": 15,
+      "businessDays": 16,
       "sla": "Over SLA",
       "previousStatus": "בוצעה",
       "previousStatusDate": "07/10/2026 13:55",
@@ -146,7 +189,7 @@
       "orderNumber": "SO25S0010849",
       "currentStatus": "ממתין ללקוח",
       "statusDate": "02/12/2026 11:10",
-      "businessDays": 15,
+      "businessDays": 16,
       "sla": "Over SLA",
       "previousStatus": "בוצעה",
       "previousStatusDate": "30/10/2025 12:02",
@@ -156,7 +199,7 @@
       "orderNumber": "SO25S0017844",
       "currentStatus": "לברור הסחר",
       "statusDate": "23/12/2026 15:50",
-      "businessDays": 0,
+      "businessDays": 1,
       "sla": "Within SLA",
       "previousStatus": "ממתין לתאום",
       "previousStatusDate": "23/12/2026 14:56",
@@ -166,7 +209,7 @@
       "orderNumber": "SO26S0002395",
       "currentStatus": "ממתין ללקוח",
       "statusDate": "07/10/2026 13:24",
-      "businessDays": 55,
+      "businessDays": 56,
       "sla": "Over SLA",
       "previousStatus": "ממתין לתאום",
       "previousStatusDate": "04/10/2026 12:03",
@@ -176,7 +219,7 @@
       "orderNumber": "SO26S0013348",
       "currentStatus": "ממתין ללקוח",
       "statusDate": "26/08/2026 16:09",
-      "businessDays": 82,
+      "businessDays": 83,
       "sla": "Over SLA",
       "previousStatus": "מבוטלת",
       "previousStatusDate": "19/08/2026 10:42",
@@ -186,7 +229,7 @@
       "orderNumber": "SO26S0013386",
       "currentStatus": "ממתין ללקוח",
       "statusDate": "03/09/2026 14:58",
-      "businessDays": 76,
+      "businessDays": 77,
       "sla": "Over SLA",
       "previousStatus": "תאום לא סופי",
       "previousStatusDate": "24/08/2026 10:08",
@@ -196,7 +239,7 @@
       "orderNumber": "SO26S0013407",
       "currentStatus": "ממתין ללקוח",
       "statusDate": "01/12/2026 14:32",
-      "businessDays": 16,
+      "businessDays": 17,
       "sla": "Over SLA",
       "previousStatus": "לברור הסחר",
       "previousStatusDate": "30/11/2026 12:16",
@@ -206,7 +249,7 @@
       "orderNumber": "SO26S0014620",
       "currentStatus": "ממתין ללקוח",
       "statusDate": "09/09/2026 12:34",
-      "businessDays": 72,
+      "businessDays": 73,
       "sla": "Over SLA",
       "previousStatus": "תאום לא סופי",
       "previousStatusDate": "24/08/2026 13:34",
@@ -216,7 +259,7 @@
       "orderNumber": "SO26S0021329",
       "currentStatus": "ממתין ללקוח",
       "statusDate": "18/11/2026 15:12",
-      "businessDays": 25,
+      "businessDays": 26,
       "sla": "Over SLA",
       "previousStatus": "אוש אין מלאי",
       "previousStatusDate": "28/10/2026 17:41",
@@ -226,7 +269,7 @@
       "orderNumber": "SO26S0022738",
       "currentStatus": "ממתין ללקוח",
       "statusDate": "17/11/2026 13:47",
-      "businessDays": 26,
+      "businessDays": 27,
       "sla": "Over SLA",
       "previousStatus": "תאום לא סופי",
       "previousStatusDate": "17/11/2026 13:09",
@@ -236,7 +279,7 @@
       "orderNumber": "SO26S0022829",
       "currentStatus": "לברור הסחר",
       "statusDate": "15/12/2026 16:46",
-      "businessDays": 6,
+      "businessDays": 7,
       "sla": "Over SLA",
       "previousStatus": "ממתין לתאום",
       "previousStatusDate": "15/12/2026 12:42",
@@ -246,7 +289,7 @@
       "orderNumber": "SO26S0024082",
       "currentStatus": "לברור הסחר",
       "statusDate": "23/12/2026 15:45",
-      "businessDays": 0,
+      "businessDays": 1,
       "sla": "Within SLA",
       "previousStatus": "ממתין לתאום",
       "previousStatusDate": "23/12/2026 15:10",
@@ -256,7 +299,7 @@
       "orderNumber": "SO26S0024178",
       "currentStatus": "לברור הסחר",
       "statusDate": "22/12/2026 16:02",
-      "businessDays": 1,
+      "businessDays": 2,
       "sla": "Within SLA",
       "previousStatus": "תאום לא סופי",
       "previousStatusDate": "22/12/2026 15:29",
@@ -266,7 +309,7 @@
       "orderNumber": "SO26S0024525",
       "currentStatus": "לברור הסחר",
       "statusDate": "23/12/2026 15:34",
-      "businessDays": 0,
+      "businessDays": 1,
       "sla": "Within SLA",
       "previousStatus": "ממתין לתאום",
       "previousStatusDate": "23/12/2026 14:46",
@@ -276,7 +319,7 @@
       "orderNumber": "SO26S0024688",
       "currentStatus": "לברור הסחר",
       "statusDate": "20/12/2026 13:46",
-      "businessDays": 3,
+      "businessDays": 4,
       "sla": "Over SLA",
       "previousStatus": "ממתין לתאום",
       "previousStatusDate": "14/12/2026 13:04",
@@ -286,7 +329,7 @@
       "orderNumber": "SO26S0025065",
       "currentStatus": "לברור הסחר",
       "statusDate": "23/12/2026 09:34",
-      "businessDays": 0,
+      "businessDays": 1,
       "sla": "Within SLA",
       "previousStatus": "תואם להפצה",
       "previousStatusDate": "23/12/2026 08:58",
@@ -296,8 +339,8 @@
       "orderNumber": "SO26S0025099",
       "currentStatus": "לברור הסחר",
       "statusDate": "21/12/2026 10:42",
-      "businessDays": 2,
-      "sla": "Within SLA",
+      "businessDays": 3,
+      "sla": "Over SLA",
       "previousStatus": "מאושרת לניפו",
       "previousStatusDate": "20/12/2026 17:13",
       "internalNote": "לקוח לא עונה"
@@ -10459,13 +10502,22 @@
         "המתנה לאיסוף": 2,
         "בוצעה": 9
       }
+    },
+    {
+      "date": "24/12/2026",
+      "totalOrdersCreated": 2,
+      "enteredWaiting": 0,
+      "exitedWaiting": 0,
+      "endingWaitingBalance": 27,
+      "firstNextStatus": {},
+      "finalStatus": {}
     }
   ],
   "todayCoordination": {
-    "date": "23/12/2026",
-    "totalOrdersCreated": 132,
-    "enteredWaiting": 69,
-    "exitedWaiting": 63
+    "date": "24/12/2026",
+    "totalOrdersCreated": 2,
+    "enteredWaiting": 0,
+    "exitedWaiting": 0
   },
   "monthly": {
     "coordinationFlow": [
@@ -10850,7 +10902,7 @@
       },
       {
         "month": "01/12/2026",
-        "totalOrdersCreated": 1633,
+        "totalOrdersCreated": 1635,
         "enteredWaiting": 822,
         "exitedWaiting": 886,
         "endingWaitingBalance": 27,
@@ -11116,9 +11168,9 @@
       "nextStatus": null,
       "currentStatus": "לברור הסחר",
       "currentState": "Still in לברור הסחר",
-      "calendarHours": 5.58,
-      "calendarDays": 0.23,
-      "businessDays": 0
+      "calendarHours": 15.42,
+      "calendarDays": 0.64,
+      "businessDays": 1
     },
     {
       "orderNumber": "SO25S0019868",
@@ -14224,9 +14276,9 @@
       "nextStatus": null,
       "currentStatus": "לברור הסחר",
       "currentState": "Still in לברור הסחר",
-      "calendarHours": 196.65,
-      "calendarDays": 8.19,
-      "businessDays": 6
+      "calendarHours": 206.48,
+      "calendarDays": 8.6,
+      "businessDays": 7
     },
     {
       "orderNumber": "SO26S0022852",
@@ -14620,9 +14672,9 @@
       "nextStatus": null,
       "currentStatus": "לברור הסחר",
       "currentState": "Still in לברור הסחר",
-      "calendarHours": 5.67,
-      "calendarDays": 0.24,
-      "businessDays": 0
+      "calendarHours": 15.5,
+      "calendarDays": 0.65,
+      "businessDays": 1
     },
     {
       "orderNumber": "SO26S0024150",
@@ -14644,9 +14696,9 @@
       "nextStatus": null,
       "currentStatus": "לברור הסחר",
       "currentState": "Still in לברור הסחר",
-      "calendarHours": 29.38,
-      "calendarDays": 1.22,
-      "businessDays": 1
+      "calendarHours": 39.22,
+      "calendarDays": 1.63,
+      "businessDays": 2
     },
     {
       "orderNumber": "SO26S0024186",
@@ -14740,9 +14792,9 @@
       "nextStatus": null,
       "currentStatus": "לברור הסחר",
       "currentState": "Still in לברור הסחר",
-      "calendarHours": 5.85,
-      "calendarDays": 0.24,
-      "businessDays": 0
+      "calendarHours": 15.68,
+      "calendarDays": 0.65,
+      "businessDays": 1
     },
     {
       "orderNumber": "SO26S0024677",
@@ -14776,9 +14828,9 @@
       "nextStatus": null,
       "currentStatus": "לברור הסחר",
       "currentState": "Still in לברור הסחר",
-      "calendarHours": 79.65,
-      "calendarDays": 3.32,
-      "businessDays": 3
+      "calendarHours": 89.48,
+      "calendarDays": 3.73,
+      "businessDays": 4
     },
     {
       "orderNumber": "SO26S0024864",
@@ -14824,9 +14876,9 @@
       "nextStatus": null,
       "currentStatus": "לברור הסחר",
       "currentState": "Still in לברור הסחר",
-      "calendarHours": 11.85,
-      "calendarDays": 0.49,
-      "businessDays": 0
+      "calendarHours": 21.68,
+      "calendarDays": 0.9,
+      "businessDays": 1
     },
     {
       "orderNumber": "SO26S0025099",
@@ -14836,9 +14888,9 @@
       "nextStatus": null,
       "currentStatus": "לברור הסחר",
       "currentState": "Still in לברור הסחר",
-      "calendarHours": 58.72,
-      "calendarDays": 2.45,
-      "businessDays": 2
+      "calendarHours": 68.55,
+      "calendarDays": 2.86,
+      "businessDays": 3
     },
     {
       "orderNumber": "SO26S0025118",
@@ -15161,12 +15213,12 @@
     {
       "month": "01/12/2026",
       "businessDays": 0,
-      "count": 20
+      "count": 16
     },
     {
       "month": "01/12/2026",
       "businessDays": 1,
-      "count": 13
+      "count": 16
     },
     {
       "month": "01/12/2026",
@@ -15181,7 +15233,7 @@
     {
       "month": "01/12/2026",
       "businessDays": 4,
-      "count": 3
+      "count": 4
     },
     {
       "month": "01/12/2026",
@@ -15191,7 +15243,12 @@
     {
       "month": "01/12/2026",
       "businessDays": 6,
-      "count": 2
+      "count": 1
+    },
+    {
+      "month": "01/12/2026",
+      "businessDays": 7,
+      "count": 1
     },
     {
       "month": "01/12/2026",
@@ -15261,13 +15318,13 @@
     {
       "month": "01/12/2026",
       "total": 55,
-      "d0_1": 33,
+      "d0_1": 32,
       "d2": 10,
       "d3": 3,
-      "d4_5": 4,
+      "d4_5": 5,
       "d6Plus": 5,
-      "pctWithin2": 0.7818181818181819,
-      "pctWithin3": 0.8363636363636363,
+      "pctWithin2": 0.7636363636363637,
+      "pctWithin3": 0.8181818181818182,
       "maxBusinessDays": 11
     }
   ],
@@ -15276,7 +15333,7 @@
     "status": "PASSED",
     "error": null,
     "basis": "latestRouteAssignment",
-    "dataAsOf": "23/12/2026 21:25",
+    "dataAsOf": "24/12/2026 07:15",
     "checks": [
       {
         "name": "one entry route per order",
@@ -15337,9 +15394,9 @@
     "currentMonth": {
       "month": "01/12/2026",
       "from": "01/12/2026",
-      "to": "23/12/2026",
+      "to": "24/12/2026",
       "partial": true,
-      "ordersReceived": 1633,
+      "ordersReceived": 1635,
       "waitingForCoordination": 730,
       "approvedForIssue": 716,
       "pickup": 3,
@@ -15529,6 +15586,14 @@
         "approvedForIssue": 59,
         "pickup": 0,
         "coordinatedMonitin": 63
+      },
+      {
+        "date": "24/12/2026",
+        "ordersReceived": 2,
+        "waitingForCoordination": 0,
+        "approvedForIssue": 0,
+        "pickup": 0,
+        "coordinatedMonitin": 0
       }
     ]
   },
@@ -15538,7 +15603,7 @@
       {
         "name": "Current Waiting: Within SLA + Over SLA = Total",
         "passed": true,
-        "detail": "24 + 3 vs total 27"
+        "detail": "21 + 6 vs total 27"
       },
       {
         "name": "Trade Treatment: With Notes + Without Notes = Total",
@@ -15548,12 +15613,12 @@
       {
         "name": "Trade Treatment: Within SLA + Over SLA = Total",
         "passed": true,
-        "detail": "6 + 11 vs total 17"
+        "detail": "5 + 12 vs total 17"
       },
       {
         "name": "Latest Entry Current Waiting: Within SLA + Over SLA = Total",
         "passed": true,
-        "detail": "26 + 1 vs total 27"
+        "detail": "24 + 3 vs total 27"
       },
       {
         "name": "Reentries-currently-waiting consistent across First/Latest Entry views",
@@ -15578,12 +15643,12 @@
       {
         "name": "Over-SLA detail unique-order count equals Over-SLA KPI",
         "passed": true,
-        "detail": "3 rows (3 unique) vs KPI 3"
+        "detail": "6 rows (6 unique) vs KPI 6"
       },
       {
         "name": "Latest Entry Over-SLA detail unique-order count equals Latest Entry Over-SLA KPI",
         "passed": true,
-        "detail": "1 rows (1 unique) vs KPI 1"
+        "detail": "3 rows (3 unique) vs KPI 3"
       },
       {
         "name": "Trade worklist unique-order count equals Trade Treatment Total",
@@ -15613,7 +15678,7 @@
       {
         "name": "Data As Of is not a 1900 placeholder date",
         "passed": true,
-        "detail": "dataAsOf=23/12/2026 21:25"
+        "detail": "dataAsOf=24/12/2026 07:15"
       }
     ]
   }
